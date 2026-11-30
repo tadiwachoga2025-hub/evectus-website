@@ -43,7 +43,7 @@ export function InterludeSection() {
 
           <Reveal y={24} delay={0.15}>
             <p className="mt-8 max-w-[54ch] font-serif text-lg italic leading-relaxed text-white/85 sm:text-xl">
-              Every engagement is engineered to global standards and grounded in local context — not templated software, not outsourced thinking, and not a slide deck that never ships.
+              We build for how your business actually runs in Zimbabwe and across Africa. You get working software, not a slide deck.
             </p>
           </Reveal>
         </div>
@@ -53,7 +53,7 @@ export function InterludeSection() {
       <div className="absolute bottom-10 left-6 z-10 md:left-12 lg:left-20">
         <Reveal y={0} delay={0.3}>
           <p className="font-satoshi text-[11px] font-bold uppercase tracking-[0.25em] text-white/60">
-            — Shifting the Culture
+            Shifting the Culture
           </p>
         </Reveal>
       </div>

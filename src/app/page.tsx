@@ -64,7 +64,7 @@ export default function Home() {
         {/* Closing CTA — conversion moment after objections are resolved */}
         <CTABanner
           headline="Ready to replace the ordinary with the extraordinary?"
-          body="Tell us about your challenge — we'll show you how we'd solve it."
+          body="Tell us about your challenge and we'll show you how we'd solve it."
           ctaLabel="Book a Consultation"
           ctaHref="/contact"
           secondaryCtaLabel="View Our Work"

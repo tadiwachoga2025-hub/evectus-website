@@ -66,7 +66,7 @@ export function CapabilitiesSection() {
                 <span className="block mt-1">delivered.</span>
               </h2>
               <p className="mt-8 max-w-[52ch] font-satoshi text-base leading-relaxed text-white/80 md:mt-10">
-                Four practice areas. One engineering team held to a single standard — measurable outcomes, complete knowledge transfer, and enterprise systems built to outlast the engagement.
+                Four practice areas. One engineering team held to a single standard: measurable outcomes, full handover of what we build, and systems that keep running after we leave.
               </p>
               <div className="mt-8 md:mt-10">
                 <Link

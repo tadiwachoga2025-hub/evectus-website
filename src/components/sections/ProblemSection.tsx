@@ -26,7 +26,7 @@ export function ProblemSection() {
 
             <Reveal y={24} delay={0.2}>
               <p className="mt-6 max-w-[58ch] font-satoshi text-lg leading-relaxed text-[#666666] md:mt-8 md:text-xl">
-                Legacy systems patched together for over a decade. Off-the-shelf software that ignores local operational context. Consultants who hand over a static slide deck and disappear before implementation. Enterprises are told to accept &ldquo;good enough&rdquo; — and it costs them the growth they are capable of.
+                Legacy systems patched together for over a decade. Off-the-shelf software that ignores local operational context. Consultants who hand over a static slide deck and disappear before implementation. Enterprises are told to accept &ldquo;good enough&rdquo;, and it costs them growth.
               </p>
             </Reveal>
 
