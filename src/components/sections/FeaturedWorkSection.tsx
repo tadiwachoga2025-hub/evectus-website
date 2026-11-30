@@ -7,28 +7,28 @@ import { Reveal, RevealGroup, RevealItem } from "@/components/ui/Reveal";
 
 const PROJECTS = [
   {
+    title: "Vertex Legal AI",
+    category: "Legal Intelligence",
+    description: "A citation-verified AI legal assistant for Zimbabwean law. Answers cite real statutes, statutory instruments and court judgments.",
+    outcome: "15,000+ legal sources, nothing invented",
+    image: "/heroes/work-legalpro.jpg",
+    href: "/case-studies#vertex-legal-ai",
+  },
+  {
     title: "SchoolPulse",
     category: "Education & Classroom Management",
-    description: "Real-time analytics and management system for institutional education scaling across southern Africa.",
-    outcome: "Automated 80% of manual admin work for teachers",
+    description: "An all-in-one classroom management system: students, progress and assignments in one place for educators.",
+    outcome: "One system for the whole classroom",
     image: "/heroes/work-schoolpulse.jpg",
     href: "/case-studies#schoolpulse",
   },
   {
-    title: "LegalPro Platform",
-    category: "Legal & Regulatory Compliance",
-    description: "Comprehensive case management, deadline tracking, and document intelligence platform.",
-    outcome: "Unified case tracking, billing, and document management",
-    image: "/heroes/work-legalpro.jpg",
-    href: "/case-studies#legalpro",
-  },
-  {
-    title: "Healing Institute TV",
-    category: "Digital Media & Streaming",
-    description: "High-concurrency streaming infrastructure and content distribution ecosystem.",
-    outcome: "Global reach with sub-2s stream latency",
-    image: "/heroes/work-streaming.jpg",
-    href: "/case-studies#healing-institute",
+    title: "PulseDesk",
+    category: "Productivity",
+    description: "A planner for every device that puts your day on a timeline, with reminders that don't get missed.",
+    outcome: "Your day on one timeline, on every device",
+    image: "/heroes/work-pulsedesk.jpg",
+    href: "/case-studies#pulsedesk",
   },
 ] as const;
 
@@ -40,7 +40,7 @@ export function FeaturedWorkSection() {
         <div className="mb-14 flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-[#1e1e1e]/10 pb-8">
           <Reveal y={20}>
             <span className="font-satoshi text-xs font-bold uppercase tracking-widest text-[#666666]">
-              Featured Engagements
+              Our products
             </span>
             <h2 className="font-clash text-3xl sm:text-5xl font-bold tracking-tight text-[#111111] mt-2">
               Selected Case Studies
@@ -48,7 +48,7 @@ export function FeaturedWorkSection() {
           </Reveal>
           <Reveal y={20} delay={0.1}>
             <p className="font-satoshi text-sm text-[#666666] max-w-md">
-              Real enterprise platforms engineered to global standards and running live across production environments.
+              Three products we built, all live today.
             </p>
           </Reveal>
         </div>

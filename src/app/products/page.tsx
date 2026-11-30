@@ -24,63 +24,39 @@ type Product = {
 const products: Product[] = [
   {
     n: "01",
-    name: "SchoolPulse",
-    tagline: "The intelligent teacher portal.",
+    name: "Vertex Legal AI",
+    tagline: "Zimbabwean law, with the citations.",
     description:
-      "An AI-powered school management platform that handles report card generation, attendance tracking, grade management, and proactive insights — giving teachers back the time to teach.",
+      "A citation-verified AI legal assistant for Zimbabwean law. Answers cite 15,000+ real statutes, statutory instruments and court judgments, and nothing is invented.",
+    category: "LegalTech AI",
+    stack: ["AI/LLM", "Legal research", "Citations"],
+    status: "Live",
+    accent: "#0EA5E9",
+    href: "/case-studies#vertex-legal-ai",
+  },
+  {
+    n: "02",
+    name: "SchoolPulse",
+    tagline: "The all-in-one classroom system.",
+    description:
+      "A classroom management system that lets educators manage students, track progress and handle assignments in one place, with less admin and more time to teach.",
     category: "EdTech SaaS",
-    stack: ["Next.js", "TypeScript", "AI/LLM"],
+    stack: ["Students", "Progress", "Assignments"],
     status: "Live",
     accent: "#4F46E5",
     href: "/case-studies#schoolpulse",
   },
   {
-    n: "02",
-    name: "LegalPro",
-    tagline: "Law practice, modernized.",
-    description:
-      "A comprehensive legal case and practice management system built for law firms and in-house legal teams. Manage cases, deadlines, documents, and billing — from one streamlined platform.",
-    category: "LegalTech SaaS",
-    stack: ["TypeScript", "Next.js", "PostgreSQL"],
-    status: "Beta",
-    accent: "#0EA5E9",
-    href: "/case-studies#legalpro",
-  },
-  {
     n: "03",
-    name: "Notify SMS",
-    tagline: "Reach anyone. Instantly.",
+    name: "PulseDesk",
+    tagline: "Never miss it.",
     description:
-      "A programmable SMS notification platform designed for businesses that need reliable, high-throughput messaging. Simple APIs, real-time delivery tracking, and a developer-first experience.",
-    category: "Communication Platform",
-    stack: ["Java", "Spring Boot", "SMS APIs"],
-    status: "Live",
-    accent: "#10B981",
-    href: "/contact",
-  },
-  {
-    n: "04",
-    name: "StarPlus",
-    tagline: "Entertainment without limits.",
-    description:
-      "A feature-rich media streaming client built for next-generation content consumption. StarPlus delivers a seamless, premium viewing experience with a modern, responsive interface.",
-    category: "Entertainment",
-    stack: ["TypeScript", "React Native"],
-    status: "In Development",
-    accent: "#F59E0B",
-    href: "/contact",
-  },
-  {
-    n: "05",
-    name: "Healing Institute TV",
-    tagline: "Faith. Community. Stream.",
-    description:
-      "A faith-based live streaming and on-demand video platform connecting ministries with their congregations globally. Built for scale, reliability, and spiritual community.",
-    category: "Faith-Tech",
-    stack: ["TypeScript", "Next.js", "Streaming APIs"],
+      "A planner for every device that puts your day on a timeline and reminds you relentlessly. Works on your phone, tablet, laptop and desktop.",
+    category: "Productivity",
+    stack: ["Timeline", "Reminders", "Cross-device"],
     status: "Live",
     accent: "#8B5CF6",
-    href: "/case-studies#healing-institute",
+    href: "/case-studies#pulsedesk",
   },
 ];
 
@@ -91,7 +67,7 @@ const statusStyles: Record<Product["status"], string> = {
 };
 
 const productStats = [
-  { label: "Products Shipped", value: "5" },
+  { label: "Products Shipped", value: "3" },
   { label: "Live in Production", value: "3" },
   { label: "TypeScript Codebase", value: "100%" },
   { label: "Year of Operation", value: "2026" },
@@ -100,7 +76,7 @@ const productStats = [
 export const metadata: Metadata = {
   title: "Products",
   description:
-    "Five products built in-house: SchoolPulse, LegalPro, Notify SMS, StarPlus, and Healing Institute TV — software engineered for the African context and beyond.",
+    "Three products built in-house: Vertex Legal AI, SchoolPulse and PulseDesk. All three are live.",
 };
 
 export default function ProductsPage() {
@@ -110,18 +86,18 @@ export default function ProductsPage() {
       <main id="main-content" tabIndex={-1} className="flex-1">
         <PageHero
           label="Our Products"
-          headline="Software built to last."
-          body="We don't just consult — we build. From education and legal practice to messaging and streaming, our products are engineered in-house for the African market — three of five already live in production."
+          headline="Software we build and run."
+          body="We build our own software as well as consulting. Our products cover legal research, classroom management and daily planning, and all three are live."
           imageSrc="/heroes/products-code.jpg"
-          imageAlt="Code on a monitor — software development"
+          imageAlt="Code on a monitor"
         />
 
         {/* Products Grid */}
         <Section tone="paper">
           <SectionHeader
             eyebrow="What We've Built"
-            heading="Five products. Five problems solved."
-            body="From education technology to legal software, communication infrastructure to media streaming — we build what Africa needs."
+            heading="Three products, three problems."
+            body="Legal research, classroom management and daily planning, each built for a specific kind of user."
           />
 
           <HairlineList>
@@ -194,20 +170,18 @@ export default function ProductsPage() {
         <Section tone="ink">
           <SectionHeader
             eyebrow="Our Approach"
-            heading="We are a product studio, not a body shop."
+            heading="We are a product studio."
             onInk
           />
           <Reveal className="-mt-6 max-w-4xl md:-mt-8">
             <p className="body-lg text-white/75 max-w-3xl mb-6">
-              Every product we build solves a real problem that African
-              businesses face. We don&apos;t build for the sake of building —
-              we build because the solution doesn&apos;t exist yet, or
-              because the existing ones weren&apos;t built for us.
+              We build a product when the tool we need doesn&apos;t exist yet,
+              or when the existing ones weren&apos;t made for businesses and
+              users here.
             </p>
             <p className="body-lg text-white/75 max-w-3xl">
-              When we take on client engagements, we bring the same product
-              discipline — rigorous discovery, rapid iteration, and delivery
-              that works on day one.
+              Client work gets the same process: careful discovery, short
+              iterations, and software that works on day one.
             </p>
           </Reveal>
 

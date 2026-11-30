@@ -11,7 +11,7 @@ import StatStrip from "@/components/ui/StatStrip";
 import Parallax from "@/components/ui/Parallax";
 
 const stats = [
-  { label: "Products Shipped", value: "5" },
+  { label: "Products Shipped", value: "3" },
   { label: "On-Time Delivery", value: "100%" },
   { label: "Milestone Hit-Rate", value: "95%" },
   { label: "Partner Retention", value: "100%" },
@@ -34,47 +34,47 @@ type Case = {
 
 const CASES: Case[] = [
   {
-    id: "schoolpulse",
-    title: "SchoolPulse",
-    kicker: "PRODUCT 01 · EDTECH",
-    body: "Teachers spend more time on paperwork than in the classroom. SchoolPulse changes that. Our AI-powered teacher portal automates report card generation, attendance tracking, and grade management — giving educators back the time to teach.",
+    id: "vertex-legal-ai",
+    title: "Vertex Legal AI",
+    kicker: "PRODUCT 01 · LEGALTECH",
+    body: "General AI tools invent citations, which is unusable in law. Vertex Legal AI is a citation-verified legal assistant for Zimbabwean law: every answer cites real statutes, statutory instruments and court judgments.",
     meta: [
-      { k: "SECTOR", v: "Education Technology" },
-      { k: "SOLUTION", v: "AI-powered teacher portal with report card generation" },
-      { k: "OUTCOME", v: "Automated 80% of manual admin work for teachers" },
+      { k: "SECTOR", v: "Legal Technology" },
+      { k: "SOLUTION", v: "Citation-verified AI legal assistant for Zimbabwean law" },
+      { k: "OUTCOME", v: "Answers grounded in 15,000+ real legal sources" },
     ],
-    image: "/heroes/case-education.jpg",
-    alt: "Teacher working with students in a classroom",
+    image: "/heroes/case-legal.jpg",
+    alt: "Vertex Legal AI home page: Every answer grounded, every citation verified",
     tone: "white",
     reversed: false,
   },
   {
-    id: "legalpro",
-    title: "LegalPro",
-    kicker: "PRODUCT 02 · LEGALTECH",
-    body: "African law firms are managing complex caseloads with outdated tools. LegalPro is a full-stack practice management system built to handle cases, deadlines, documents, clients, and billing — all from one platform designed for the way lawyers actually work.",
+    id: "schoolpulse",
+    title: "SchoolPulse",
+    kicker: "PRODUCT 02 · EDTECH",
+    body: "Teachers juggle student records, progress tracking and assignments across separate tools. SchoolPulse is an all-in-one classroom management system that brings them together, so educators can spend their time teaching.",
     meta: [
-      { k: "SECTOR", v: "Legal Technology" },
-      { k: "SOLUTION", v: "Full-stack case & practice management system" },
-      { k: "OUTCOME", v: "Unified case tracking, billing, and document management" },
+      { k: "SECTOR", v: "Education Technology" },
+      { k: "SOLUTION", v: "Classroom management system for educators" },
+      { k: "OUTCOME", v: "Students, progress and assignments in one place" },
     ],
-    image: "/heroes/case-legal.jpg",
-    alt: "Legal documents and scales of justice",
+    image: "/heroes/case-education.jpg",
+    alt: "SchoolPulse home page: Empowering Educators to Shape Tomorrow",
     tone: "paper",
     reversed: true,
   },
   {
-    id: "healing-institute",
-    title: "Healing Institute TV",
-    kicker: "PRODUCT 03 · FAITH-TECH",
-    body: "A faith community shouldn't be limited by geography. Healing Institute TV is a live streaming and on-demand platform built to connect ministries with their congregations globally — engineered for reliability, scale, and community.",
+    id: "pulsedesk",
+    title: "PulseDesk",
+    kicker: "PRODUCT 03 · PRODUCTIVITY",
+    body: "Tasks and reminders end up scattered, and things get missed. PulseDesk puts your day on a timeline with reminders that don't get missed, on your phone, tablet, laptop and desktop.",
     meta: [
-      { k: "SECTOR", v: "Faith & Media Streaming" },
-      { k: "SOLUTION", v: "Live streaming platform for ministries and congregations" },
-      { k: "OUTCOME", v: "Global reach with sub-2s stream latency" },
+      { k: "SECTOR", v: "Productivity" },
+      { k: "SOLUTION", v: "Cross-device planner with a daily timeline and reminders" },
+      { k: "OUTCOME", v: "A day you can see at a glance, with reminders that arrive" },
     ],
-    image: "/heroes/case-streaming.jpg",
-    alt: "People gathered in worship and community",
+    image: "/heroes/work-pulsedesk.jpg",
+    alt: "PulseDesk home screen: Never miss it, a planner that puts your day on a timeline",
     tone: "white",
     reversed: false,
   },
@@ -83,7 +83,7 @@ const CASES: Case[] = [
 export const metadata: Metadata = {
   title: "Case Studies",
   description:
-    "Real software, real impact: how SchoolPulse, LegalPro, and Healing Institute TV solve genuine problems for schools, law firms, and ministries.",
+    "How Vertex Legal AI, SchoolPulse and PulseDesk work, and the problem each one is built to solve.",
 };
 
 export default function CaseStudiesPage() {
@@ -93,8 +93,8 @@ export default function CaseStudiesPage() {
       <main id="main-content" tabIndex={-1} className="flex-1">
         <PageHero
           label="Our Work"
-          headline="Real software. Real impact."
-          body="We build products that solve genuine problems — for schools, law firms, ministries, and businesses across Africa and beyond."
+          headline="Products we run ourselves."
+          body="Three products we built and run ourselves: a legal research assistant, a classroom system and a daily planner."
           imageSrc="/heroes/case-studies-hero.jpg"
           imageAlt="Analytics charts on a screen"
         />
